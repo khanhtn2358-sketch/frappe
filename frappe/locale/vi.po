@@ -32609,3 +32609,6 @@ msgstr ""
 msgid "← Back to upload files"
 msgstr ""
 
+msgid "Search or type a command"
+msgstr "Tìm kiếm hoặc nhập lệnh"
+
